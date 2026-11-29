@@ -56,7 +56,7 @@ I'm a developer from Massachusetts obsessed with figuring out how things work un
 | Duo | 271 | 49 | 18.1% | 881 | 3.97 | 144 | 49h |
 | Squad | 221 | 44 | 19.9% | 442 | 2.50 | 0 | 42h |
 
-_Last updated: Sat, 28 Nov 2026 19:02:20 GMT_
+_Last updated: Sun, 29 Nov 2026 00:45:57 GMT_
 <!--FN_END-->
 
 > *"Indian once, Indian forever"*
