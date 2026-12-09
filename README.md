@@ -19,6 +19,7 @@ I'm a developer from Massachusetts obsessed with figuring out how things work un
 
 - **🟡 [Gold Client](https://github.com/pangrusak/Gold-Client)** — An automated Java-to-JavaScript source translator built to port Minecraft 1.12.2 Forge/Fabric mods (and their dependencies) to run natively in the browser.
 - **🪨 [EaglerRock](https://github.com/pangrusak/eaglerrock)** — A runtime and compatibility layer focused on translating ARM64 native ELF libraries to WebAssembly and emulating Android/Bionic behavior in-browser.
+- **🪨🪨 [EaglerRock2](https://github.com/pangrusak/eaglerrock2)** — A revival of the original EaglerRock project that focuses on optimizing the workflow, using an emulator and harness, instead of running the code natively, for the price of FPS.
 - **🌐 BionicsCAM** — A custom web-based CAM pipeline for FRC Team 4909 that processes Onshape 3D CAD exports directly into machine G-code for milling robot parts. A fork of Team 6328's PenguinCAM.
 - **🤖 FRC Team 4909 Robot Code** — Competition robot software built with Java, WPILib, CTRE Phoenix 6, PathPlanner, and PhotonVision.     2nd year, btw.
 
